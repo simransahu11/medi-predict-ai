@@ -1,0 +1,112 @@
+{
+  "Flu": {
+    "description": "Influenza (flu) is a contagious respiratory illness caused by influenza viruses that infect the nose, throat, and lungs.",
+    "precautions": [
+      "Get plenty of rest",
+      "Drink lots of fluids",
+      "Stay home to avoid spreading",
+      "Cover mouth when coughing",
+      "Wash hands frequently"
+    ],
+    "medicines": ["Paracetamol", "Ibuprofen", "Oseltamivir"]
+  },
+  "Common Cold": {
+    "description": "A viral infection of the upper respiratory tract, primarily affecting the nose and throat.",
+    "precautions": [
+      "Rest and stay hydrated",
+      "Use saline nasal drops",
+      "Gargle with salt water",
+      "Avoid close contact with others",
+      "Maintain good hygiene"
+    ],
+    "medicines": ["Paracetamol", "Cetirizine", "Vitamin C"]
+  },
+  "Migraine": {
+    "description": "A neurological condition characterized by intense, debilitating headaches often accompanied by nausea and sensitivity to light.",
+    "precautions": [
+      "Rest in a dark, quiet room",
+      "Apply cold compress to head",
+      "Avoid triggers like bright lights",
+      "Stay hydrated",
+      "Practice stress management"
+    ],
+    "medicines": ["Sumatriptan", "Ibuprofen", "Aspirin"]
+  },
+  "Gastroenteritis": {
+    "description": "Inflammation of the digestive tract causing diarrhea, vomiting, and abdominal pain.",
+    "precautions": [
+      "Stay hydrated with ORS",
+      "Eat bland foods (BRAT diet)",
+      "Avoid dairy and fatty foods",
+      "Wash hands thoroughly",
+      "Rest adequately"
+    ],
+    "medicines": ["ORS", "Loperamide", "Probiotics"]
+  },
+  "Pneumonia": {
+    "description": "A serious lung infection that inflames air sacs, which may fill with fluid or pus.",
+    "precautions": [
+      "Complete full antibiotic course",
+      "Get plenty of rest",
+      "Drink warm fluids",
+      "Use humidifier",
+      "Seek immediate medical attention"
+    ],
+    "medicines": ["Amoxicillin", "Azithromycin", "Paracetamol"]
+  },
+  "Bronchitis": {
+    "description": "Inflammation of the bronchial tubes that carry air to and from the lungs, causing cough and mucus production.",
+    "precautions": [
+      "Avoid smoking and pollutants",
+      "Use humidifier",
+      "Drink warm liquids",
+      "Get adequate rest",
+      "Practice breathing exercises"
+    ],
+    "medicines": ["Cough syrup", "Bronchodilators", "Paracetamol"]
+  },
+  "Allergy": {
+    "description": "An immune system reaction to a foreign substance that's not typically harmful to the body.",
+    "precautions": [
+      "Identify and avoid allergens",
+      "Keep windows closed during high pollen",
+      "Use air purifiers",
+      "Shower after outdoor activities",
+      "Take antihistamines as prescribed"
+    ],
+    "medicines": ["Cetirizine", "Loratadine", "Nasal spray"]
+  },
+  "Hypertension": {
+    "description": "A chronic condition where blood pressure in the arteries is persistently elevated.",
+    "precautions": [
+      "Reduce salt intake",
+      "Exercise regularly",
+      "Maintain healthy weight",
+      "Limit alcohol consumption",
+      "Monitor blood pressure regularly"
+    ],
+    "medicines": ["Amlodipine", "Losartan", "Atenolol"]
+  },
+  "Diabetes": {
+    "description": "A metabolic disorder characterized by high blood sugar levels over a prolonged period.",
+    "precautions": [
+      "Monitor blood sugar regularly",
+      "Follow diabetic diet plan",
+      "Exercise daily",
+      "Take medications as prescribed",
+      "Regular health checkups"
+    ],
+    "medicines": ["Metformin", "Insulin", "Glimepiride"]
+  },
+  "Asthma": {
+    "description": "A chronic respiratory condition causing inflammation and narrowing of airways, leading to breathing difficulties.",
+    "precautions": [
+      "Avoid asthma triggers",
+      "Use inhaler as prescribed",
+      "Monitor peak flow regularly",
+      "Keep rescue inhaler handy",
+      "Avoid cold air and exercise-induced triggers"
+    ],
+    "medicines": ["Salbutamol inhaler", "Budesonide", "Montelukast"]
+  }
+}

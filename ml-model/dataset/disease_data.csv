@@ -1,0 +1,41 @@
+symptoms,disease
+"fever,headache,fatigue,body_ache",Flu
+"fever,headache,fatigue,cough",Flu
+"fever,cough,fatigue,sore_throat",Flu
+"headache,fatigue,sore_throat,cough",Common Cold
+"headache,sore_throat,cough,runny_nose",Common Cold
+"cough,sore_throat,runny_nose,sneezing",Common Cold
+"headache,nausea,sensitivity_to_light,dizziness",Migraine
+"headache,nausea,vomiting,sensitivity_to_light",Migraine
+"severe_headache,nausea,dizziness,blurred_vision",Migraine
+"nausea,vomiting,diarrhea,stomach_pain",Gastroenteritis
+"vomiting,diarrhea,stomach_pain,fever",Gastroenteritis
+"diarrhea,stomach_pain,nausea,fatigue",Gastroenteritis
+"fever,cough,chest_pain,difficulty_breathing",Pneumonia
+"fever,chest_pain,difficulty_breathing,fatigue",Pneumonia
+"cough,chest_pain,difficulty_breathing,fever",Pneumonia
+"cough,chest_pain,fatigue,mucus_production",Bronchitis
+"cough,fatigue,chest_discomfort,shortness_of_breath",Bronchitis
+"persistent_cough,chest_discomfort,fatigue,wheezing",Bronchitis
+"sneezing,runny_nose,itchy_eyes,congestion",Allergy
+"itchy_eyes,runny_nose,sneezing,watery_eyes",Allergy
+"runny_nose,congestion,sneezing,itchy_throat",Allergy
+"headache,dizziness,blurred_vision,chest_pain",Hypertension
+"dizziness,headache,shortness_of_breath,nosebleeds",Hypertension
+"chest_pain,dizziness,fatigue,irregular_heartbeat",Hypertension
+"frequent_urination,excessive_thirst,fatigue,blurred_vision",Diabetes
+"excessive_thirst,fatigue,frequent_urination,slow_healing",Diabetes
+"fatigue,frequent_urination,excessive_hunger,weight_loss",Diabetes
+"wheezing,shortness_of_breath,chest_tightness,cough",Asthma
+"shortness_of_breath,wheezing,cough,chest_tightness",Asthma
+"cough,wheezing,difficulty_breathing,chest_tightness",Asthma
+"fever,headache,body_ache,chills",Flu
+"sore_throat,cough,runny_nose,congestion",Common Cold
+"severe_headache,sensitivity_to_sound,nausea,vomiting",Migraine
+"stomach_pain,diarrhea,vomiting,dehydration",Gastroenteritis
+"high_fever,cough,chest_pain,rapid_breathing",Pneumonia
+"persistent_cough,mucus_production,wheezing,fatigue",Bronchitis
+"itchy_nose,sneezing,watery_eyes,congestion",Allergy
+"high_blood_pressure,headache,dizziness,fatigue",Hypertension
+"increased_thirst,frequent_urination,fatigue,blurred_vision",Diabetes
+"difficulty_breathing,wheezing,cough,chest_tightness",Asthma
